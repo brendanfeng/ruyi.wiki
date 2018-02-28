@@ -1,16 +1,16 @@
-*App
-   *Header/NavBar
-      *Logo
-      *Search
-         *Front-End Form
-      *Start a Project
-      *Sign In / User Dropdown
-   *Main Project Index
+* App
+   * Header/NavBar
+      * Logo
+      * Search
+         * Front-End Form
+      * Start a Project
+      * Sign In / User Dropdown
+   * Main Project Index
    
 
-*Session Form
+* Session Form
    * Session Form Container
-      *Session Form
+      * Session Form
          * Input fields
    * Sign Up
 
@@ -20,30 +20,30 @@
       * Backed Projects
       * Profile
 
-*New User Form
+* New User Form
    * New User Form Container
-      *New User Form
+      * New User Form
          * Input fields
 
-*New Project Form
+* New Project Form
    * New Project Form Container
        * Input fields
        * Tab
 
-*Edit Project Form
+* Edit Project Form
    * Campaign Tab
 
-*Project Show
+* Project Show
    * Project Container
       * Project Description
          * Project Status
       * Project Info
-          *Campaign Tab
-          *FAQ
-          *Updates
+          * Campaign Tab
+          * FAQ
+          * Updates
       * Pledges/Rewards
 
-*Search Page
-   *Search Container
+* Search Page
+   * Search Container
        * Search Filters
        * Project Box

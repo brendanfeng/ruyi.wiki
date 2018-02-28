@@ -2,9 +2,9 @@
 
 Welcome to the ruyi project! Check out the documents below for more information
 
-* [Component Hierarchy](https://github.com/brendanfeng/ruyi/wiki/Component-Hierarchy)
-* [Database Schema](https://github.com/brendanfeng/ruyi/wiki/Database-Schema)
+* [Component Hierarchy](component-hierarchy)
+* [Database Schema](schema)
 * [MVP List](mvp-list)
-* [Routes](https://github.com/brendanfeng/ruyi/wiki/Routes)
-* [Sample State](https://github.com/brendanfeng/ruyi/wiki/Sample-State)
-* [Wireframes](https://github.com/brendanfeng/ruyi/wiki/Wireframes)
+* [Routes](routes)
+* [Sample State](sample-state)
+* [Wireframes](wireframes)

@@ -2,9 +2,9 @@
 
 Welcome to the ruyi project! Check out the documents below for more information
 
+* [MVP List](mvp-list)
 * [Component Hierarchy](component-hierarchy)
 * [Database Schema](schema)
-* [MVP List](mvp-list)
 * [Routes](routes)
 * [Sample State](sample-state)
 * [Wireframes](wireframes)

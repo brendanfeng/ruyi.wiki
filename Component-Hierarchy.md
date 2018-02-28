@@ -32,6 +32,7 @@
 
 * ### Edit Project Form
    * Tabs
+      * Basics
    * Preview
 
 * ### Public Project Show

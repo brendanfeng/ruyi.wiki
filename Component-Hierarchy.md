@@ -27,11 +27,14 @@
       * New User Form
          * Input fields
 
-* ### Edit Project Form
-   * Campaign Tab
-   * Tabs
+* ### Private Project Show
+   * Tabs that click into Edit Project Form
 
-* ### Project Show
+* ### Edit Project Form
+   * Tabs
+   * Preview
+
+* ### Public Project Show
    * Project Container
       * Project Description
          * Project Status

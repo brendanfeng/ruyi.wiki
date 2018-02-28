@@ -1,6 +1,6 @@
 # ruyi Project Proposal
 
-Welcome to the ruyi project! Check out the documents below for more information
+Welcome to the ruyi project, a clone of Kickstarter! Check out the documents below for more information
 
 * [MVP List](mvp-list)
 * [Component Hierarchy](component-hierarchy)

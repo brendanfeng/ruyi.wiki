@@ -1,4 +1,4 @@
-# ruyi: As you desire
+# ruyi: as you desire
 
 * [Component Hierarchy](https://github.com/brendanfeng/ruyi/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/brendanfeng/ruyi/wiki/Database-Schema)

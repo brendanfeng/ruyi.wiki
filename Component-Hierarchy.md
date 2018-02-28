@@ -14,7 +14,7 @@
          * Input fields
    * Sign Up
 
-*User Profile
+* User Profile
    * Container
       * Created Projects
       * Backed Projects

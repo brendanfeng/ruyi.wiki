@@ -16,16 +16,16 @@
          * Input fields
    * Sign Up
 
+* ### New User Form
+   * New User Form Container
+      * New User Form
+         * Input fields
+
 * ### User Profile
    * Container
       * Created Projects
       * Backed Projects
       * Profile
-
-* ### New User Form
-   * New User Form Container
-      * New User Form
-         * Input fields
 
 * ### Private Project Show
    * Tabs that click into Edit Project Form

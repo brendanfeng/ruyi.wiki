@@ -41,7 +41,6 @@
       * Project Info
           * Campaign Tab
           * FAQ
-          * Updates
       * Pledges/Rewards
 
 * ### Search Page

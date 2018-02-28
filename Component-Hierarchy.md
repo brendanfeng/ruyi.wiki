@@ -1,4 +1,4 @@
-### * App
+* ### App
    * Header/NavBar
       * Logo
       * Search
@@ -10,28 +10,28 @@
       * Sign In / User Dropdown
    * Main Project Index
 
-### * Session Form
+* ### Session Form
    * Session Form Container
       * Session Form
          * Input fields
    * Sign Up
 
-### * User Profile
+* ### User Profile
    * Container
       * Created Projects
       * Backed Projects
       * Profile
 
-### * New User Form
+* ### New User Form
    * New User Form Container
       * New User Form
          * Input fields
 
-### * Edit Project Form
+* ### Edit Project Form
    * Campaign Tab
    * Tabs
 
-### * Project Show
+* ### Project Show
    * Project Container
       * Project Description
          * Project Status
@@ -41,7 +41,7 @@
           * Updates
       * Pledges/Rewards
 
-### * Search Page
+* ### Search Page
    * Search Container
        * Search Filters
        * Project Box

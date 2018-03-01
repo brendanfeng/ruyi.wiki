@@ -54,16 +54,21 @@
         username: "DarrenBuffet",
         img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       },
-      rewards: {
-        1: {
-          id: 1,
-          title: "A hug",
-          description: "For comfort",
-          pledge_amount: 10,
-          project_id: 3
-        }
+    rewards: {
+      1: {
+        id: 1,
+        title: "A hug",
+        description: "For comfort",
+        pledge_amount: 10,
+        project_id: 3
       }
-    }
+    },
+    categories: {
+     1: {
+        id: 1,
+        title: "Games",
+        description: "For the avid player",
+        supercategory_id: null
   },
   ui: {
     loading: true/false,

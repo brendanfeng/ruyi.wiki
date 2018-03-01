@@ -17,10 +17,11 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
-| `img_url`            | string    | not null                       |
+| `img_url`            | string    |                                |
 | `description`        | string    | not null                       |
-| `story`              | string    | not null                       |
-| `goal`               | integer   | not null, indexed         | 
+| `story`              | string    |                                |
+| `goal`               | integer   | indexed                        |
+| `public`             | boolean   | not null, default: false       | 
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -45,22 +46,24 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
-| `description`     | string    | not null                       |             
+| `description`     | string    | not null                       |
+| `supercategory_id`| integer   | indexed, foreign key           |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
++ `supercategory_id` references `categories`
 
 ## `backings`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `project_id`      | integer   | not null, indexed, foreign key |
-| `reward_id`       | integer   | not null, indexed, foreign key |             
+| `reward_id`       | integer   | not null, indexed, foreign key |
+| `pledge_amount`   | integer   | not null                       |              
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `project_id` references `projects`
 + `reward_id` references `rewards`
 + index on `[:reward_id, :user_id], unique: true`
 

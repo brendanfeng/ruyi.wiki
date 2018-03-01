@@ -72,3 +72,6 @@
 | `project_id`      | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
++ `project_id` references `projects`
++ `category_id` references `rewards`

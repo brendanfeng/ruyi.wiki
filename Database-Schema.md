@@ -63,3 +63,12 @@
 + `project_id` references `projects`
 + `reward_id` references `rewards`
 + index on `[:project_id, :user_id], unique: true`
+
+## `categorizings`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `category_id`     | integer   | not null, indexed, foreign key |
+| `project_id`      | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |

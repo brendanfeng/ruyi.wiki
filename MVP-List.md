@@ -6,8 +6,8 @@ MVP Features:
    * Projects may be created, edited, shown, and deleted
    * Projects are public/private
 * ## Backings
-   * Projects are backed by many users at a reward level
+   * Projects are backed by many users - users can back a project multiple times, but only once per reward level.
 * ## Search
-   * Projects are searchable through an interactive search form, that can also be clicked into another page
+   * Projects are searchable through an interactive search form, but will redirect to a search results component
 * ## Categories
    * Projects have a category, and categories can be searched for through search form

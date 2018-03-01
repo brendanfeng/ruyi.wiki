@@ -1,4 +1,3 @@
-# MVP Features:
 * ## Users
    * User Auth in both front end and back end
 * ## Hosting on Heroku

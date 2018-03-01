@@ -62,7 +62,7 @@
 + `user_id` references `users`  
 + `project_id` references `projects`
 + `reward_id` references `rewards`
-+ index on `[:project_id, :user_id], unique: true`
++ index on `[:reward_id, :user_id], unique: true`
 
 ## `categorizings`
 | column name       | data type | details                        |

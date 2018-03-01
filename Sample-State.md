@@ -27,8 +27,7 @@
         title: "Better Knee Pad",
         description: "New Sports Technology",
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
-        story: "Made from a new material from the African country of Wakanda, we bring you the greatest innovation since 
-                prescription goggles!",
+        story: "Made from a new material from the African country of Wakanda, we bring you the greatest innovation since prescription goggles!",
         creator_id: 17,
         backers: 16,
         public: true

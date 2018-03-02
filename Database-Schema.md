@@ -34,7 +34,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
-| `requirement`     | integer   | not null, check (requirement > 0)|
+| `requirement`     | integer   | not null, default: 0           |
 | `description`     | text      | not null                       |
 | `project_id`      | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
@@ -61,7 +61,7 @@
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `project_id`      | integer   | not null, indexed, foreign key |
 | `reward_id`       | integer   | indexed, foreign key           |
-| `pledge_amount`   | integer   | not null, check (pledge_amount > 0)|              
+| `pledge_amount`   | integer   | not null, default: 0)          |              
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 

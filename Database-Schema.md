@@ -18,8 +18,8 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `img_url`            | string    |                                |
-| `description`        | string    | not null                       |
-| `story`              | string    |                                |
+| `description`        | text      | not null                       |
+| `story`              | text      |                                |
 | `goal`               | integer   | indexed, default: 0            |
 | `pledged_amount`     | integer   | not null, indexed, default: 0  |
 | `public`             | boolean   | not null, default: false       | 
@@ -34,8 +34,8 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
-| `pledge_amount`   | integer   | not null,                      |
-| `description`     | string    | not null                       |
+| `requirement`     | integer   | not null, check (requirement > 0)|
+| `description`     | text      | not null                       |
 | `project_id`      | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -47,7 +47,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
-| `description`     | string    | not null                       |
+| `description`     | text      | not null                       |
 | `supercategory_id`| integer   | indexed, foreign key           |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -61,7 +61,7 @@
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `project_id`      | integer   | not null, indexed, foreign key |
 | `reward_id`       | integer   | indexed, foreign key           |
-| `pledge_amount`   | integer   | not null                       |              
+| `pledge_amount`   | integer   | not null, check (pledge_amount > 0)|              
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 

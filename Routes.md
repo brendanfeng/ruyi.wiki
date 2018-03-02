@@ -37,7 +37,7 @@
 + `/login`
 + `/signup`
 + `/profile/:userId` - user profile
-Note: create a project will be a modal that redirects to login if not signed in
+   + Note: create a project will be a modal that redirects to login if not signed in
 + `/projects/:projId` - project show page
 + `/projects/:projId/edit` - update a project
 + `/discover` - search filtered page - will show projects based on categories and/or search terms

@@ -65,7 +65,8 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `users`  
++ `user_id` references `users`
++ `project_id` references `projects`  
 + `reward_id` references `rewards`
 + index on `[:reward_id, :user_id], unique: true`
 

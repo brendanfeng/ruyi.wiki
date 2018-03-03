@@ -18,7 +18,7 @@
         title: "Video Game Development",
         blurb: "Best eSport since Starcraft",
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
-        story: "We're a games company producing a game specifically for competitive play that combines multiple genres - this is a ThirdPerson-Shooter RealTimeStrategy MOBA that will dominate the world!"
+        story: "We're a games company producing a game specifically for competitive play that combines multiple genres - this is a ThirdPerson-Shooter RealTimeStrategy MOBA that will dominate the world!",
         category: "games",
         creator_id: 13,
         backers: 45,

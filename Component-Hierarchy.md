@@ -22,9 +22,8 @@
       * Created Projects (Linked to Project in Title)
       * Backed Projects (Linked to Project in Title)
 
-* ### New Project Form Container
-   * New Project Form
-      * Input fields
+* ### Create Project Form Container
+   * Create Project Form
 
 * ### Edit Project Form Container
    * Edit Project Form

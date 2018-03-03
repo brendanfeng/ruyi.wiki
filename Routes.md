@@ -25,12 +25,10 @@
 
 ## Frontend Routes
 + `/` - project list, separated by category
-+ `/login`
-+ `/signup`
-+ `/profile/:userId` - user profile
+   + login and signup are modals in header
 + `/projects/create` - create a project
-+ `/projects/:projId` - project show page
 + `/projects/:projId/edit` - update a project
++ `/projects/:projId` - project show page
 + `/discover` - search filtered page - will show projects based on categories and/or search terms
 
 ___________________________

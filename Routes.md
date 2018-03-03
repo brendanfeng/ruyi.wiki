@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users/:id` - returns the user information for specific user
++ `GET /api/users/:id` - returns the user information for specific user, including backed/followed projects
 + `POST /api/users` - sign up
 
 ### `session`
@@ -16,7 +16,7 @@
 
 ### `projects`
 + `GET /api/projects` - returns relevant projects (filtered by `data`/`params`)
-+ `GET /api/projects/:id` - returns project and all rewards associated with project
++ `GET /api/projects/:id` - returns project, # of backers, # of follows, and all rewards associated with project
 + `POST /api/projects` - creates a project
 + `PATCH /api/projects/:id` - update a project
 + `DELETE /api/projects/:id` - remove a project
@@ -24,7 +24,6 @@
 ### `rewards`
 + `POST /api/rewards` - creates a reward
 + `DELETE /api/rewards` - deletes a reward
-
 ---
 
 ## Frontend Routes
@@ -39,6 +38,10 @@
 
 ___________________________
 BONUS: Follows, Subcategories
+
+### `follows`
++ `POST /api/rewards` - creates a reward
++ `DELETE /api/rewards` - deletes a reward
 
 ### `categories`
 + `GET /api/categories/` - returns all categories and 5 projects per category

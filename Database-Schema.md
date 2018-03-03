@@ -16,43 +16,19 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
-| `img_url`            | string    |                                |
+| `title`              | string    | not null pg_trgm index         |
+| `img_url`            | string    | not null                       |
 | `description`        | text      | not null                       |
-| `story`              | text      |                                |
-| `goal`               | integer   | indexed, default: 0            |
-| `pledged_amount`     | integer   | not null, indexed, default: 0  |
+| `story`              | text      | not null                       |
+| `category`           | text      | not null pg_trgm index         |
+| `goal`               | integer   | not null                       |
+| `pledged_amount`     | integer   | not null, default: 0           |
 | `public`             | boolean   | not null, default: false       | 
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `creator_id` references `users`  
-
-## `rewards`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `title`           | string    | not null                       |
-| `requirement`     | integer   | not null, default: 0           |
-| `description`     | text      | not null                       |
-| `project_id`      | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `project_id` references `projects`
-
-## `categories`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `title`           | string    | not null                       |
-| `description`     | text      | not null                       |
-| `supercategory_id`| integer   | indexed, foreign key           |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `supercategory_id` references `categories`
 
 ## `backings`
 | column name       | data type | details                        |
@@ -68,7 +44,46 @@
 + `user_id` references `users`
 + `project_id` references `projects`  
 + `reward_id` references `rewards`
-+ index on `[:reward_id, :user_id], unique: true`
++ index on `[:user_id, :reward_id], unique: true`
+
+## `rewards`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `title`           | string    | not null                       |
+| `requirement`     | integer   | not null, default: 0           |
+| `description`     | text      | not null                       |
+| `project_id`      | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `project_id` references `projects`
+
+BONUS: Subcategories, Follows
+______________________________________________________________________________
+## `follows`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `follower_id`     | integer   | not null, indexed, foreign key |
+| `project_id`      | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `project_id` references `projects`
++ `follower_id` references `users`
+
+## `categories`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `title`           | string    | not null                       |
+| `description`     | text      | not null                       |
+| `supercategory_id`| integer   | indexed, foreign key           |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `supercategory_id` references `categories`
 
 ## `categorizings`
 | column name       | data type | details                        |
@@ -80,4 +95,4 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `project_id` references `projects`
-+ `category_id` references `rewards`
++ `category_id` references `categories`

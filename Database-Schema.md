@@ -58,8 +58,8 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `project_id` references `projects`
-
-BONUS: Subcategories, Follows
+______________________________________________________________________________
+# BONUS: Subcategories, Follows
 ______________________________________________________________________________
 ## `follows`
 | column name       | data type | details                        |

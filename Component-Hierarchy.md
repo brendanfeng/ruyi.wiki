@@ -2,47 +2,37 @@
    * Header/NavBar
       * Logo
       * Search
-         * Front-End Form
+         * Modal
+         * Routes to Search Form if "View all" clicked
       * Start a Project
          * New Project Form
             * New Project Form Container
             * Input fields
-      * Sign In / User Dropdown
+      * Sign In / Sign Up Modal
+         * Session Form Container
+            * Session Form
+         * Create User Form Container
+            * Create User Form
    * Main Project Index
-
-* ### Session Form
-   * Session Form Container
-      * Session Form
-         * Input fields
-   * Sign Up
-
-* ### New User Form
-   * New User Form Container
-      * New User Form
-         * Input fields
+   * Footer - Presentational only
 
 * ### User Profile
    * Container
+      * Image
       * Created Projects
       * Backed Projects
-      * Profile
-
-* ### Private Project Show
-   * Tabs that click into Edit Project Form
 
 * ### Edit Project Form
    * Tabs
       * Basics
    * Preview
 
-* ### Public Project Show
+* ### Project Show
    * Project Container
-      * Project Description
-         * Project Status
-      * Project Info
-          * Campaign Tab
-          * FAQ
-      * Pledges/Rewards
+      * Project Blurb
+         * Project Status Bar
+      * Project Story
+      * Pledges/Rewards Sidebar
 
 * ### Search Page
    * Search Container

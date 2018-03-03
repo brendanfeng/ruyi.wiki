@@ -5,7 +5,7 @@
       1: {
         id: 1,
         title: "Board Game Extravaganza!",
-        description: "I love board games!",
+        blurb: "I love board games!",
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
         story: "Going to build the largest library for board games in the heart of New York City!",
         category: "games",
@@ -16,7 +16,7 @@
       2: {
         id: 2,
         title: "Video Game Development",
-        description: "Best eSport since Starcraft",
+        blurb: "Best eSport since Starcraft",
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
         story: "We're a games company producing a game specifically for competitive play that combines multiple genres - this is a ThirdPerson-Shooter RealTimeStrategy MOBA that will dominate the world!"
         category: "games",
@@ -27,7 +27,7 @@
       3: {
         id: 3,
         title: "Better Knee Pad",
-        description: "New Sports Technology",
+        blurb: "New Sports Technology",
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
         story: "Made from a new material from the African country of Wakanda, we bring you the greatest innovation since prescription goggles!",
         category: "design & tech",
@@ -46,11 +46,6 @@
         id: 13,
         username: "BobGates",
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
-      },
-      29: {
-        id: 29,
-        username: "LTomlinson",
-        img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
       },
       34: {
         id: 34,
@@ -78,6 +73,8 @@
   session: {
     currentUser: {
       id: 29
+      username: "LTomlinson",
+      img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
     }
   }
 }

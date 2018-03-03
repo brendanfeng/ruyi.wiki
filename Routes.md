@@ -39,7 +39,7 @@
 ___________________________
 BONUS: Follows, Subcategories
 
-## API Endpoints
+# API Endpoints
 
 ### `follows`
 + `POST /api/rewards` - creates a reward

@@ -1,4 +1,4 @@
-# RuYi Project Proposal
+#Project Proposal
 
 Welcome to the RuYi project, a clone of Kickstarter! Check out the documents below for more information
 

@@ -10,6 +10,7 @@
             * Session Form
       * User Dropdown (if logged in)
    * Main Project Index
+      * Project Profiles
    * Footer - Presentational only
 
 * ### Sign Up Modal

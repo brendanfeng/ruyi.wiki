@@ -36,9 +36,9 @@
 + `/discover` - search filtered page - will show projects based on categories and/or search terms
 
 ___________________________
-BONUS: Follows, Subcategories
+# BONUS: Follows, Subcategories
 
-# API Endpoints
+## API Endpoints
 
 ### `follows`
 + `POST /api/rewards` - creates a reward

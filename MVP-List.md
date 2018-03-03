@@ -11,4 +11,4 @@
    * Projects are searchable through an interactive search form, but will redirect to a search results component
 * ## Categories
    * Projects have a category, and categories can be searched for through search form
-* ## Production Readme
+* ## Production README

@@ -16,9 +16,9 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null pg_trgm index         |
 | `img_url`            | string    | not null                       |
-| `description`        | text      | not null                       |
+| `blurb`              | string    | not null                       |
 | `story`              | text      | not null                       |
-| `category`           | text      | not null pg_trgm index         |
+| `category`           | string    | not null pg_trgm index         |
 | `goal`               | integer   | not null                       |
 | `pledged_amount`     | integer   | not null, default: 0           |
 | `public`             | boolean   | not null, default: false       | 
@@ -50,7 +50,7 @@
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
 | `requirement`     | integer   | not null, default: 0           |
-| `description`     | text      | not null                       |
+| `description`     | string    | not null                       |
 | `project_id`      | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |

@@ -8,6 +8,7 @@
         description: "I love board games!",
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
         story: "Going to build the largest library for board games in the heart of New York City!",
+        category: "games",
         creator_id: 11,
         backers: 0,
         public: false

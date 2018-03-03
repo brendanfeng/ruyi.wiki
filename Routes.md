@@ -24,7 +24,6 @@
 ### `rewards`
 + `POST /api/rewards` - creates a reward
 + `DELETE /api/rewards` - deletes a reward
----
 
 ## Frontend Routes
 + `/` - project list, separated by category

@@ -32,7 +32,7 @@
 
 * ### Project Show
    * Project Container
-      * Edit Project Button
+      * Edit Project Button (seen only if author)
       * Project Blurb
          * Project Status Bar
       * Project Story

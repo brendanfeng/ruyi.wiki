@@ -6,8 +6,8 @@
         id: 1,
         title: "Board Game Extravaganza!",
         description: "I love board games!",
-        img_url: null,
-        story: null,
+        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
+        story: "Going to build the largest library for board games in the heart of New York City!",
         creator_id: 11,
         backers: 0,
         public: false
@@ -16,8 +16,9 @@
         id: 2,
         title: "Video Game Development",
         description: "Best eSport since Starcraft",
-        img_url: null,
-        story: null,
+        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
+        story: "We're a games company producing a game specifically for competitive play that combines multiple genres - this is a ThirdPerson-Shooter RealTimeStrategy MOBA that will dominate the world!"
+        category: "games",
         creator_id: 13,
         backers: 45,
         public: true
@@ -28,6 +29,7 @@
         description: "New Sports Technology",
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
         story: "Made from a new material from the African country of Wakanda, we bring you the greatest innovation since prescription goggles!",
+        category: "design & tech",
         creator_id: 17,
         backers: 16,
         public: true
@@ -63,13 +65,6 @@
         project_id: 3
       }
     },
-    categories: {
-     1: {
-        id: 1,
-        title: "Games",
-        description: "For the avid player",
-        supercategory_id: null
-  },
   ui: {
     loading: true/false,
     modal: true/false,
@@ -77,7 +72,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    AddProjectForm: ["Project title cannot be blank", "Project description cannot be blank"],
+    AddProjectForm: ["Please fill out required fields"],
   },
   session: {
     currentUser: {

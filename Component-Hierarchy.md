@@ -4,31 +4,35 @@
       * Search
          * Modal
          * Routes to Search Form if "View all" clicked
-      * Start a Project
-         * New Project Form
-            * New Project Form Container
-            * Input fields
-      * Sign In / Sign Up Modal
+      * Start a Project (links to Create Project Form Container)
+      * Sign In Dropdown (if logged out)
          * Session Form Container
             * Session Form
-         * Create User Form Container
-            * Create User Form
+      * User Dropdown (if logged in)
    * Main Project Index
    * Footer - Presentational only
 
-* ### User Profile
-   * Container
-      * Image
-      * Created Projects
-      * Backed Projects
+* ### Sign Up Modal
+   * Create User Form Container
+      * Create User Form
 
-* ### Edit Project Form
-   * Tabs
-      * Basics
+* ### User Profile
+   * UserContainer
+      * Image
+      * Created Projects (Linked to Project in Title)
+      * Backed Projects (Linked to Project in Title)
+
+* ### New Project Form Container
+   * New Project Form
+      * Input fields
+
+* ### Edit Project Form Container
+   * 
    * Preview
 
 * ### Project Show
    * Project Container
+      * Edit Project Button
       * Project Blurb
          * Project Status Bar
       * Project Story
@@ -37,4 +41,4 @@
 * ### Search Page
    * Search Container
        * Search Filters
-       * Project Box
+       * Project Profiles

@@ -27,8 +27,8 @@
       * Input fields
 
 * ### Edit Project Form Container
-   * 
-   * Preview
+   * Edit Project Form
+   * Preview - Links to Project Show
 
 * ### Project Show
    * Project Container

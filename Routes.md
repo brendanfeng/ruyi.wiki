@@ -39,6 +39,8 @@
 ___________________________
 BONUS: Follows, Subcategories
 
+## API Endpoints
+
 ### `follows`
 + `POST /api/rewards` - creates a reward
 + `DELETE /api/rewards` - deletes a reward

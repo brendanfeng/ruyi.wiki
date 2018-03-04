@@ -71,7 +71,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    project_form: ["Please fill out required fields"],
+    signup: ["Password length is too short (minimum 6 characters)"]
+    project_form: ["Please complete required fields"],
   },
   session: {
     currentUser: {

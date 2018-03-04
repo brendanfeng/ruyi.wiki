@@ -5,17 +5,18 @@
          * Modal on change
          * Routes to Search Form if "View all" clicked
       * Start a Project (links to Create Project Form Container)
-      * Sign In Dropdown (if logged out)
-         * Session Form Container
-            * Session Form
+      * Sign In Link (if logged out)
       * User Dropdown (if logged in)
    * Main Project Index
       * Project Profiles
    * Footer - Presentational only
 
-* ### Sign Up Modal
+* ### Sign Up
    * Create User Form Container
       * Create User Form
+* ### Login 
+   * Session Form Container
+      * Session Form
 
 * ### User Profile
    * UserContainer

@@ -26,9 +26,7 @@
 ## Frontend Routes
 + `/` - project list, separated by category
 + `/login`
-   + dropdown from header
 + `/signup`
-   + signup is a modal linked to in login dropdown
 + `/projects/:projId` - project show page
 + `/discover` - search filtered page - will show projects based on categories and/or search terms
 + `/projects/create` - create a project

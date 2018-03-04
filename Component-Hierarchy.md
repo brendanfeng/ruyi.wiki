@@ -2,7 +2,7 @@
    * Header/NavBar
       * Logo
       * Search
-         * Modal
+         * Dropdown
          * Routes to Search Form if "View all" clicked
       * Start a Project (links to Create Project Form Container)
       * Sign In Dropdown (if logged out)

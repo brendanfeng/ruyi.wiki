@@ -1,6 +1,6 @@
 * ## Hosting on Heroku (0.5 days)
 * ## Users (1.5 days)
-   * Sign Up/Login account, guest demo login, basic user profile
+   * Sign Up/Login account, guest demo login
 * ## Projects (4 days)
    * Projects belong to a Creator, who may have many projects
    * Projects may be created, edited, shown, and deleted

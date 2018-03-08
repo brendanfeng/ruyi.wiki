@@ -12,7 +12,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null pg_trgm index         |
+| `title`              | string    | not null pg_trgm index unique  |
 | `img_url`            | string    | not null                       |
 | `blurb`              | string    | not null                       |
 | `story`              | text      | not null                       |

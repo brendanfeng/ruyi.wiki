@@ -12,11 +12,11 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null pg_trgm index unique  |
+| `title`              | string    | not null gin-indexed unique    |
 | `img_url`            | string    | not null                       |
 | `blurb`              | string    | not null                       |
 | `story`              | text      | not null                       |
-| `category`           | string    | not null pg_trgm index         |
+| `category`           | string    | not null gin-indexed           |
 | `goal`               | integer   | not null                       |
 | `pledged_amount`     | integer   | not null, default: 0           |
 | `public`             | boolean   | not null, default: false       | 

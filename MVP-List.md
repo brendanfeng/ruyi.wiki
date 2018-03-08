@@ -14,3 +14,4 @@
    * Projects are searchable through an interactive search form, but will redirect to a search results component
    * Search Form Component will be landing page for Categories view (viewing all project related to a Category)
 * ## Production README (0.5 days)
+* ## BONUS:

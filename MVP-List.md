@@ -14,4 +14,15 @@
    * Projects are searchable through an interactive search form, but will redirect to a search results component
    * Search Form Component will be landing page for Categories view (viewing all project related to a Category)
 * ## Production README (0.5 days)
-* ## BONUS:
+_____________
+* # BONUS:
+   * ## User Profile
+      * Each user has a profile with their created and backed projects
+   * ## Adding Project Features
+      * Projects have funding deadlines
+      * Projects have a location
+      * Project can have an optional main video
+   * ## Follows
+      * Each user may follow a project
+   * ## Subcategories
+      * Categories have subcategories, and a project can belong to a more specific subcategory as well
